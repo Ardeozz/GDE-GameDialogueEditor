@@ -1,0 +1,390 @@
+:root {
+  --surface: #fffefa;
+  --soft: #ecf4ee;
+  --ink: #252c29;
+}
+:root[data-theme='dark'] {
+  --surface: #282e2d;
+  --soft: #254039;
+  --ink: #e7ece9;
+}
+header {
+  padding: 0 15px;
+}
+header .brand {
+  font-size: 0;
+  gap: 0;
+  margin: 0;
+}
+header button {
+  padding: 9px;
+}
+header .function {
+  font-size: 13px;
+}
+header .launch {
+  color: var(--accent);
+}
+.crumb {
+  min-width: 0;
+  max-width: 100%;
+  font-size: 15px;
+  color: var(--muted);
+}
+.crumb b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 550;
+}
+.crumb b:last-of-type {
+  color: var(--ink);
+}
+.crumb svg,
+.title span {
+  flex: none;
+}
+@media (max-width: 1110px) {
+  header > button:nth-of-type(-n + 2) {
+    font-size: 0;
+    gap: 0;
+  }
+  header i {
+    margin: 0 3px;
+  }
+}
+@media (max-width: 990px) {
+  header .function {
+    font-size: 0;
+    gap: 0;
+  }
+  header .function svg {
+    width: 19px;
+    height: 19px;
+  }
+}
+.card .badge {
+  color: var(--accent);
+  white-space: normal;
+  text-align: left;
+  font-size: 13px;
+  padding: 5px 4px 0;
+  overflow-wrap: anywhere;
+}
+.effect .rule-icon,
+.condition .rule-icon {
+  opacity: 1;
+  flex: none;
+  margin: 0;
+}
+.sheet-bg {
+  z-index: 90;
+}
+.sheet {
+  width: min(465px, 95vw);
+  max-height: 90vh;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 12px 52px #0003;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.sheet.wide {
+  width: min(985px, 95vw);
+  height: min(685px, 91vh);
+  padding: 0;
+  gap: 0;
+  overflow: hidden;
+}
+.sheet-head,
+.sheet form,
+.tabs,
+.recent,
+.flex {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.sheet form input {
+  flex: 1;
+}
+.sheet-head {
+  justify-content: space-between;
+}
+.wide .sheet-head {
+  padding: 14px 22px;
+  border-bottom: 1px solid var(--border);
+}
+.sheet h2,
+.sheet h3,
+.sheet p {
+  margin: 0;
+}
+.sheet h2 {
+  font-size: 19px;
+  letter-spacing: -0.3px;
+}
+.sheet h3 {
+  font-size: 15px;
+}
+.sheet label {
+  display: grid;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+}
+.sheet input:not([type='checkbox']),
+.sheet textarea,
+.sheet select {
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  background: var(--paper);
+  border: 1px solid var(--border);
+  padding: 9px 11px;
+  border-radius: 8px;
+  width: 100%;
+  user-select: text;
+  outline: none;
+}
+.sheet :is(input, textarea, select):focus {
+  border-color: var(--accent);
+}
+.sheet textarea {
+  min-height: 70px;
+  max-height: 160px;
+  overflow: auto;
+}
+.sheet button {
+  white-space: normal;
+  text-align: left;
+}
+.sheet .chosen,
+.sheet .recent button {
+  color: var(--accent);
+  background: var(--soft);
+}
+.sheet small {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+.recent {
+  flex-wrap: wrap;
+}
+.recent button {
+  font-size: 12px;
+  padding: 6px 9px;
+}
+.stack {
+  display: grid;
+  gap: 8px;
+  overflow: auto;
+  min-height: 40px;
+  padding-right: 3px;
+}
+.stack:empty {
+  display: none;
+}
+.stack button {
+  justify-content: space-between;
+}
+.entry {
+  display: grid;
+  gap: 6px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+.tabs button {
+  flex: 1;
+  white-space: nowrap;
+  font-size: 13px;
+}
+.sheet p {
+  line-height: 1.55;
+  white-space: pre-wrap;
+  user-select: text;
+}
+.sheet input[type='checkbox'] {
+  accent-color: var(--accent);
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  margin: 0;
+}
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 315px;
+  flex: 1;
+  min-height: 0;
+}
+.split aside,
+.stage {
+  overflow: auto;
+  padding: 24px;
+  min-height: 0;
+}
+.stage {
+  background: var(--paper);
+}
+.split aside {
+  border-left: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+.split hr {
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  width: 100%;
+  margin: 1px;
+}
+.playtop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 26px;
+}
+.conversation {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px 24px;
+}
+.conversation h3 {
+  margin-top: 9px;
+  color: var(--accent);
+}
+.conversation p {
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+.conversation .reply {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 16px;
+  justify-content: flex-start;
+  gap: 12px;
+  font-size: 16px;
+  line-height: 1.45;
+}
+.reply svg {
+  color: var(--accent);
+  flex: none;
+}
+.reply small {
+  display: block;
+  margin-top: 6px;
+}
+.reply:disabled {
+  opacity: 0.74;
+  border-style: dashed;
+}
+.sheet label.toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--ink);
+}
+.legend {
+  display: flex;
+  gap: 22px;
+  font-size: 13px;
+  color: var(--muted);
+  margin: 10px 0 30px;
+}
+.legend span:before {
+  content: '';
+  display: inline-block;
+  width: 25px;
+  border-top: 2px solid currentColor;
+  margin: 0 8px 4px 0;
+}
+.legend span + span:before {
+  border-top-style: dashed;
+}
+.atlas {
+  position: relative;
+}
+.atlas g {
+  color: var(--muted);
+  cursor: pointer;
+}
+.atlas g:hover,
+.atlas .highlight {
+  color: var(--accent);
+}
+.atlas .block {
+  position: absolute;
+  left: 8px;
+  display: grid;
+  justify-content: stretch;
+  align-content: center;
+  background: var(--surface);
+  width: 254px;
+  height: 90px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  padding: 17px;
+  border-radius: 13px;
+}
+.block strong {
+  font-size: 16px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.connections {
+  display: grid;
+  gap: 4px;
+}
+.connections button {
+  justify-content: flex-start;
+}
+.location {
+  padding: 10px;
+  width: 100%;
+  justify-content: space-between;
+  background: var(--paper);
+  line-height: 1.5;
+}
+.location small {
+  display: block;
+  margin-bottom: 4px;
+}
+.location svg,
+.flex svg {
+  flex: none;
+}
+.actor-pick {
+  background: transparent;
+  color: var(--muted);
+  max-width: 20px;
+  border: 0;
+  cursor: pointer;
+}
+.actor-pick option {
+  background: var(--surface);
+  color: var(--ink);
+}
+.split aside {
+  overflow-x: hidden;
+}
+.split hr {
+  margin: 0;
+}
+.atlas g:focus {
+  outline: none;
+}
+.atlas g:focus-visible circle {
+  stroke-width: 3;
+}
+.sheet .reply:disabled small {
+  color: var(--ink);
+}

@@ -1,0 +1,18 @@
+[package]
+name = "dialogue-canvas"
+version = "0.2.0"
+edition = "2021"
+license = "MIT"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+rfd = "0.15"
+tempfile = "3"
+serde = { version = "1", features = ["derive"] }
+
+[profile.release]
+opt-level = 2
+strip = true
